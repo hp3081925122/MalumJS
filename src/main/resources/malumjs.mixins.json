@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.hp.malumjs.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "StaffMixin",
+    "BoltMixin",
+    "SpiritPropertyMixin",
+    "SpiritHarvestMixin",
+    "SoulDataMixin",
+    "ReapingMixin",
+    "SoulWardMixin",
+    "SpiritAltarMixin",
+    "RitualPlinthMixin",
+    "TotemBaseMixin",
+    "TotemEffectMixin"
+  ],
+  "client": ["CodexMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
